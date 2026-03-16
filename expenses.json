@@ -1,0 +1,12 @@
+[
+    {
+        "item": "talong",
+        "amount": 10,
+        "category": "Transport"
+    },
+    {
+        "item": "grab rife",
+        "amount": 100,
+        "category": "Entertainment"
+    }
+]
